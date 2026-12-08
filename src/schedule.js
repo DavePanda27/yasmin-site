@@ -10,7 +10,8 @@ export const services = [
   { id: 'leczniczy', name: 'Masaż leczniczy', minutes: 60 },
   { id: 'lomi', name: 'Lomi Lomi', minutes: 90 },
   { id: 'kamienie', name: 'Gorące kamienie', minutes: 90 },
-  { id: 'kark', name: 'Kark i szyja', minutes: 30 }
+  { id: 'kobido', name: 'Masaż Kobido rozszerzony (5 technik)', minutes: 90 },
+  { id: 'balijski', name: 'Masaż balijski', minutes: 90 }
 ];
 export const toMinutes = value => Number(value.slice(0, 2)) * 60 + Number(value.slice(3, 5));
 export const toTime = minutes => `${String(Math.floor(minutes / 60)).padStart(2, '0')}:${String(minutes % 60).padStart(2, '0')}`;

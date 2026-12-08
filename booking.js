@@ -63,7 +63,7 @@ async function init() {
   try {
     const data = await api('/api/services');
     service.replaceChildren(new Option('Wybierz masaż', ''));
-    data.services.forEach(s => service.add(new Option(`${s.name} · ${s.minutes} min`, s.id)));
+    data.services.forEach(s => service.add(new Option(s.name, s.id)));
     date.min = data.today;
     const max = new Date(`${data.today}T12:00:00Z`); max.setUTCDate(max.getUTCDate() + data.schedule.horizon);
     date.max = max.toISOString().slice(0, 10);
