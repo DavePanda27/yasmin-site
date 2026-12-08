@@ -4,12 +4,13 @@ export const schedule = {
   closedDates: []
 };
 export const services = [
-  { id: 'relaks', name: 'Masaż relaksacyjny', minutes: 60, price: 'od 100 zł' },
-  { id: 'plecy', name: 'Plecy i kręgosłup', minutes: 50, price: '120 zł' },
-  { id: 'leczniczy', name: 'Masaż leczniczy', minutes: 60, price: '160 zł' },
-  { id: 'lomi', name: 'Lomi Lomi', minutes: 90, price: 'od 150 zł' },
-  { id: 'kamienie', name: 'Gorące kamienie', minutes: 90, price: '200 zł' },
-  { id: 'kark', name: 'Kark i szyja', minutes: 30, price: '90 zł' }
+  { id: 'relaks', name: 'Masaż relaksacyjny', minutes: 60 },
+  { id: 'gleboki', name: 'Masaż tkanek głębokich', minutes: 60 },
+  { id: 'plecy', name: 'Plecy i kręgosłup', minutes: 50 },
+  { id: 'leczniczy', name: 'Masaż leczniczy', minutes: 60 },
+  { id: 'lomi', name: 'Lomi Lomi', minutes: 90 },
+  { id: 'kamienie', name: 'Gorące kamienie', minutes: 90 },
+  { id: 'kark', name: 'Kark i szyja', minutes: 30 }
 ];
 export const toMinutes = value => Number(value.slice(0, 2)) * 60 + Number(value.slice(3, 5));
 export const toTime = minutes => `${String(Math.floor(minutes / 60)).padStart(2, '0')}:${String(minutes % 60).padStart(2, '0')}`;
